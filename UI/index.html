@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>ZIP SPLIT TOOL</h2>
+
+<div class="field">
+  <label>Folder nguồn</label>
+  <input id="source" readonly>
+  <button onclick="pick('source')">Chọn</button>
+</div>
+
+<div class="field">
+  <label>Folder output</label>
+  <input id="output" readonly>
+  <button onclick="pick('output')">Chọn</button>
+</div>
+
+<div class="field">
+  <label>Dung lượng tối đa (MB)</label>
+  <input id="size" type="number" value="">
+</div>
+
+<div class="field">
+  <label>Tên file zip</label>
+  <input id="zipName" value="">
+</div>
+
+<div id="progressWrapper" class="progress-wrapper">
+  <progress id="progress" max="100"></progress>
+  <div id="status">0% | ETA: --</div>
+</div>
+
+<div class="actions">
+  <button id="startBtn" onclick="start()">▶ Start</button>
+  <button id="pauseBtn" onclick="pause()" disabled>⏸ Pause</button>
+  <button id="cancelBtn" onclick="cancel()" disabled>❌ Cancel</button>
+</div>
+
+<pre id="log"></pre>
+
+<script src="renderer.js"></script>
+</body>
+</html>

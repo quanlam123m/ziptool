@@ -1,0 +1,14 @@
+{
+  "name": "zip-split-tool",
+  "version": "1.0.0",
+  "description": "Tool chia nhỏ zip theo dung lượng",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "archiver": "^5.3.2",
+    "electron": "^30.0.0",
+    "fs-extra": "^11.2.0"
+  }
+}
